@@ -1,4 +1,4 @@
-# Note
+# Updating Note
 
 * [Gem & Bundler](https://sayaku.github.io/blog/2016/05/05/rubyde-rvm-gem-bundler/)
 
